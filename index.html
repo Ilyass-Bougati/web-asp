@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice</title>
+</head>
+<style>
+    td {
+        padding: 5px 10px;
+        text-align: center;
+        width: 100px;
+        height: 100px;
+    }
+    table {
+        border-radius: 10px;
+    }
+
+    .rlc {
+        border-radius: 0 0 0 10px;
+    }
+
+    .ruc {
+        border-radius: 10px 0 0 0;
+    }
+
+    .llc {
+        border-radius: 0 0 10px 0;
+    }
+
+    .luc {
+        border-radius: 0 10px 0 0;
+    }
+</style>
+<body>
+    <table border="1" align="center" onclick="d()">
+        <tr>
+            <td class="ruc">
+                1
+            </td>
+            <td>
+                2
+            </td>
+            <td>
+                3
+            </td>
+            <td class="luc">
+                4
+            </td>
+        </tr>
+        <tr>
+            <td>
+                1
+            </td>
+            <td rowspan="2" colspan="2">
+                2
+            </td>
+            <!--<td>
+                3
+            </td>-->
+            <td>
+                4
+            </td>
+        </tr><tr>
+            <td>
+                1
+            </td>
+            <!--<td>
+                2
+            </td>
+            <td>
+                3
+            </td>-->
+            <td rowspan="2" class="llc">
+                4
+            </td>
+        </tr><tr>
+            <td class="rlc">
+                1
+            </td>
+            <td>
+                2
+            </td>
+            <td>
+                3
+            </td>
+            <!--
+            <td>
+                4
+            </td>
+            -->
+        </tr>
+    </table>
+</body>
+<script>
+    let colors = [
+        "Salmon",
+        "LightPink",
+        "Coral",
+        "LemonChiffon",
+        "Plum",
+        "PaleGreen",
+        "PaleTurquoise",
+        "NavajoWhite"
+    ]
+
+    tds = document.querySelectorAll("td")
+    function d() {
+        for (let i = 0; i < tds.length; i++) {
+                tds[i].innerText = i + 1
+                tds[i].style.backgroundColor = colors[Math.floor(Math.random()*10)%7]
+        }
+    }
+    
+</script>
+</html>

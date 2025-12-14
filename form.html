@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<style>
+    *{
+        font-size: 26px;
+    }
+    textarea {
+        width: 100%;
+    }
+</style>
+<body>
+    <form action="DataReception.asp" method="get">
+        <table style="margin: 0 auto;width: 400px;">
+            <tr>
+                <td>
+                    <label for="nom" required>Votre Nom</label>
+                    <input type="text" placeholder="nom" name="nom" id="nom" required>
+                </td>
+                <td>
+                    <label for="prenom">Votre Prenom</label>
+                    <input type="text" placeholder="prenom" name="prenom" id="prenom" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="email">Votre email</label>
+                    <input type="email" placeholder="email@email.com" name="email" id="email" required>
+                </td>
+                <td>
+                    <label for="gsm">Votre GSM</label>
+                    <input type="text" placeholder="06xxxxxxxx" name="gsm" id="gsm" required>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <label for="message">Votre Message</label>
+                    <br>
+                    <textarea name="message" id="message" placeholder="message" required></textarea>
+                </td>
+            </tr>
+            <tr style="text-align: center;">
+                <td colspan="2">
+                    <button type="submit">Envoyer</button>
+                </td>
+            </tr>
+        </table>    
+    </form>
+</body>
+</html>
+
